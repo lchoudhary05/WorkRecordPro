@@ -1,0 +1,6 @@
+@WorkRecordPro.API_HostAddress = http://localhost:5223
+
+GET {{WorkRecordPro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
